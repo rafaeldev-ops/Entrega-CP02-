@@ -1,6 +1,6 @@
 # Auditoria — Exercício 10 (Desafio): antes e depois
 
-**Aluno:** Rafael · **RM:** 571199 · **Turma:** 1TDCPF
+**Aluno:** Rafael
 **Disciplina:** Coding for Security — FIAP · **OWASP Top 10 (2025)**
 
 Alvo: `app_vulneravel.py` (cópia do enunciado). Correções em `app_seguro.py`.
